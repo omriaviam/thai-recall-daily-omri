@@ -1,6 +1,6 @@
 # Thai Recall
 
-A static, no-account Thai vocabulary trainer. 210 records extracted from all 22 pages of the supplied Thai.pdf. All English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
+A static, no-account Thai vocabulary trainer with 305 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 95 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
 
 ## Run locally
 
@@ -31,3 +31,10 @@ Source PDF is not redistributed. Keep only the application files above in the Pa
 ## 7 November 2026 update
 Added 35 new words and phrases from the two supplied lesson-note images (245 cards total). Existing vocabulary was deduplicated by Thai word, including alternate romanizations. New cards retain the supplied romanization; only examples present in the notes are shown. Missing examples are hidden. The unambiguous rao variant is used for We / Us; the ambiguous phuo-gan variant was not synthesized. Thai spellings for new audio were reconstructed from the meanings and romanizations because the images contain no Thai script. The New filter shows this batch. Existing IDs and browser progress keys remain unchanged.
 
+## 23 November 2026 update
+
+Added 60 new vocabulary and phrase cards from three supplied lesson-note images; total 305. Skipped 11 existing entries by Thai identity and meaning despite alternate romanizations: a few days, make a wish, sometimes, yet, finished, tired, sleep, wake up, tourist, cold, and noodles. Purple example sentences accompany their corresponding new word rather than becoming duplicate cards. Standalone phrases in the notes remain phrase cards.
+
+The New filter now shows the 23 November batch. All 245 existing records and IDs are unchanged, and the browser progress key is unchanged. No examples were invented where none were supplied. As with the previous image batch, the Thai spelling for synthesis was reconstructed internally from the provided meanings and romanizations. The visible source romanizations were preserved even where their spelling or tone notation differs from standard Thai pronunciation. New audio uses Premwadee, with Niwat for w265.
+
+Validation: all 60 new MP3 files decoded successfully; actual playback, all new card contents, example visibility, mobile overflow, absence of Thai script in the UI, and persistence of old and new progress passed browser checks. Existing data was compared against the pre-update baseline.
