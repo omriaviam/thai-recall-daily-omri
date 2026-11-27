@@ -2838,5 +2838,171 @@
     "examplePronunciation": "",
     "source": "Lesson notes · 23 Nov 2026",
     "added": "2026-11-23"
+  },
+  {
+    "id": "w306",
+    "meaning": "Half",
+    "pronunciation": "khrûeng",
+    "thai": "ครึ่ง",
+    "example": "Two and a half hours",
+    "examplePronunciation": "sɔ̌ɔng chûa-moong khrûeng",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w307",
+    "meaning": "Time",
+    "pronunciation": "wee-laa",
+    "thai": "เวลา",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w308",
+    "meaning": "Noon / Midday",
+    "pronunciation": "thîang",
+    "thai": "เที่ยง",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w309",
+    "meaning": "Same as / Similar to / Like",
+    "pronunciation": "mǔean-gàp",
+    "thai": "เหมือนกับ",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w310",
+    "meaning": "Cancel",
+    "pronunciation": "yók-lôek",
+    "thai": "ยกเลิก",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w311",
+    "meaning": "Must / Have to",
+    "pronunciation": "dtông",
+    "thai": "ต้อง",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w312",
+    "meaning": "Airport",
+    "pronunciation": "sà-nǎam-bin",
+    "thai": "สนามบิน",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w313",
+    "meaning": "Help / Help me",
+    "pronunciation": "chûai-dûai",
+    "thai": "ช่วยด้วย",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w314",
+    "meaning": "Rent",
+    "pronunciation": "châo",
+    "thai": "เช่า",
+    "example": "I will rent a motorcycle",
+    "examplePronunciation": "phǒm jà châo mɔɔ-sai",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w315",
+    "meaning": "Use / Spend",
+    "pronunciation": "chái",
+    "thai": "ใช้",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w316",
+    "meaning": "Scream / Shriek",
+    "pronunciation": "gríit",
+    "thai": "กรี๊ด",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w317",
+    "meaning": "Sound / Voice / Noise",
+    "pronunciation": "sǐang",
+    "thai": "เสียง",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w318",
+    "meaning": "Every day",
+    "pronunciation": "thúk-wan",
+    "thai": "ทุกวัน",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w319",
+    "meaning": "All day / Whole day",
+    "pronunciation": "tháng-wan",
+    "thai": "ทั้งวัน",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w320",
+    "meaning": "Rest / Relax",
+    "pronunciation": "phák-phɔ̀ɔn",
+    "thai": "พักผ่อน",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "w321",
+    "meaning": "Immediately / Go ahead",
+    "pronunciation": "loei",
+    "thai": "เลย",
+    "example": "Go ahead and eat / Eat right away",
+    "examplePronunciation": "kin loei",
+    "source": "Lesson notes · 27 Nov 2026",
+    "added": "2026-11-27",
+    "additionalExamples": [
+      {
+        "english": "Go ahead / Go right away",
+        "pronunciation": "bpai loei"
+      }
+    ]
   }
 ]
