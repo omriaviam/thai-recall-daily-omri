@@ -1,6 +1,6 @@
 # Thai Recall
 
-A static, no-account Thai vocabulary trainer with 333 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 123 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
+A static, no-account Thai vocabulary trainer with 350 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 140 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
 
 ## Run locally
 
@@ -52,3 +52,11 @@ Added 12 new words and phrases from the supplied lesson-note image (dc4laqsnffjs
 All 321 previous records and IDs are unchanged. The New filter shows this batch. Visible meanings and romanizations retain the source wording and tone marks; Thai spellings are reconstructed internally for native Thai synthesis. No examples were invented.
 
 Audio uses Premwadee, with Niwat for w322 and w331. Validation passed for all 12 audio files, playback, new card contents, mobile overflow, absence of Thai script in the UI, and persistence of old and new progress.
+
+## 2 December 2026 update
+
+Added 17 new words and phrases from dc6km5sqisns738s7acg.jpg, for 350 cards total. Skipped eight existing entries: More than, All day, Teach, Speak, All / Entire / Whole, Feel, Elsewhere, and Other people. Source examples accompany Forget, Better / Better than, and Change. The standalone cycling template and the two standalone sentences are cards; unspecified places remain blank. Examples belonging to skipped words do not create duplicate cards.
+
+All 333 previous records and IDs remain unchanged. The New filter shows this batch. Visible text preserves source meanings and tone marks. Thai spellings are reconstructed internally for native Thai synthesis; no examples or place names were invented.
+
+Audio uses Premwadee, with Niwat for w338, w339, w340, w348, and w350. All 17 MP3 files decoded successfully. Browser checks passed for playback, all new card contents and example visibility, mobile overflow, absence of Thai script in the interface, and persistence of old and new progress.
