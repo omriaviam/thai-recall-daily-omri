@@ -1,6 +1,6 @@
 # Thai Recall
 
-A static, no-account Thai vocabulary trainer with 350 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 140 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
+A static, no-account Thai vocabulary trainer with 360 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 150 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
 
 ## Run locally
 
@@ -60,3 +60,7 @@ Added 17 new words and phrases from dc6km5sqisns738s7acg.jpg, for 350 cards tota
 All 333 previous records and IDs remain unchanged. The New filter shows this batch. Visible text preserves source meanings and tone marks. Thai spellings are reconstructed internally for native Thai synthesis; no examples or place names were invented.
 
 Audio uses Premwadee, with Niwat for w338, w339, w340, w348, and w350. All 17 MP3 files decoded successfully. Browser checks passed for playback, all new card contents and example visibility, mobile overflow, absence of Thai script in the interface, and persistence of old and new progress.
+
+## 7 December 2026 update
+
+Added 10 new words and standalone phrases from the supplied image; skipped six existing vocabulary entries. Examples accompany Smile, Many things, and End of the year. Examples for existing Mostly and Often do not create duplicate cards. All 350 previous records and IDs remain unchanged. Source romanizations and meanings are preserved; Thai spellings are reconstructed internally for native Thai TTS. The New filter shows this batch.
