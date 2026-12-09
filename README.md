@@ -1,6 +1,6 @@
 # Thai Recall
 
-A static, no-account Thai vocabulary trainer with 360 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 150 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
+A static, no-account Thai vocabulary trainer with 378 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 168 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
 
 ## Run locally
 
@@ -64,3 +64,11 @@ Audio uses Premwadee, with Niwat for w338, w339, w340, w348, and w350. All 17 MP
 ## 7 December 2026 update
 
 Added 10 new words and standalone phrases from the supplied image; skipped six existing vocabulary entries. Examples accompany Smile, Many things, and End of the year. Examples for existing Mostly and Often do not create duplicate cards. All 350 previous records and IDs remain unchanged. Source romanizations and meanings are preserved; Thai spellings are reconstructed internally for native Thai TTS. The New filter shows this batch.
+
+## 9 December 2026 update
+
+Added 18 words and phrases from dcb8phmbb8gc7382smt0.jpg; skipped seven existing entries: Before, Elsewhere, Better, Use, Same, Difficult, and Again. The supplied sauce sentence accompanies Dipping sauce. Examples attached to skipped vocabulary do not create duplicate cards. Explicit color phrases include the color word; Want / Want to is distinct from the existing ordering word.
+
+All 360 previous records and IDs are unchanged. Visible meanings and romanizations retain the source wording and tone marks. Thai spellings are reconstructed internally for native Thai synthesis; no examples were invented. The New filter shows this batch.
+
+All 18 new audio files use Premwadee. Browser checks passed for decoding all audio files, playback, card and example content, mobile overflow, absence of Thai script in the interface, and persistence of old and new progress.
