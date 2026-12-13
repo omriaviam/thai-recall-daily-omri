@@ -1,6 +1,6 @@
 # Thai Recall
 
-A static, no-account Thai vocabulary trainer with 388 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 178 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
+A static, no-account Thai vocabulary trainer with 442 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 178 additions from lesson-note images and 54 from a vocabulary workbook. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
 
 ## Run locally
 
@@ -76,3 +76,11 @@ All 18 new audio files use Premwadee. Browser checks passed for decoding all aud
 ## 13 December 2026 update
 
 Added 10 cards from the lesson image, including three standalone phrases. The tiger and bear sentence is the example for Tiger. The bus destination stays blank as supplied. Skipped eight existing entries, including the shorter form of Get well soon. All 378 previous records and IDs are unchanged. Thai spellings for audio were reconstructed from the supplied meanings and romanizations.
+
+## 13 December 2026 vocabulary workbook
+
+The workbook contains 128 populated rows, including 16 entries below the main table. Two rows list alternatives and two spellings of the same Thai word for fast share one card. Its 129 distinct terms reuse 75 existing cards and add 54. The original 388 records and their IDs are unchanged. The New filter shows the 54 additions.
+
+The first visit per browser saves the 129 cards, preserving other stars and review history. The same applies to a backup from before the update. Unstarring one of these cards returns it to All words. The choice survives reloads and progress exports. Due reviews remain available regardless of folder.
+
+New cards use English translations and the supplied romanizations and examples where present. The two Hebrew-only entries use phǒm gɔ̂ɔ mʉ̌an-gan (Me too) and chin (Get used to). No examples were added for rows without examples.

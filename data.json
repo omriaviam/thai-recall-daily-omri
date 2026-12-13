@@ -3674,5 +3674,545 @@
     "examplePronunciation": "",
     "source": "Lesson notes · 13 Dec 2026",
     "added": "2026-12-13"
+  },
+  {
+    "id": "w389",
+    "meaning": "Girlfriend / Boyfriend",
+    "pronunciation": "faen",
+    "thai": "แฟน",
+    "example": "My girlfriend",
+    "examplePronunciation": "faen phǒm",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w390",
+    "meaning": "This one",
+    "pronunciation": "an-níi",
+    "thai": "อันนี้",
+    "example": "I'll take this one.",
+    "examplePronunciation": "ao an-níi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w391",
+    "meaning": "This is",
+    "pronunciation": "nîi khʉʉ",
+    "thai": "นี่คือ",
+    "example": "This is my girlfriend.",
+    "examplePronunciation": "nîi khʉʉ faen phǒm",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w392",
+    "meaning": "Mine",
+    "pronunciation": "khɔ̌ɔng-phǒm",
+    "thai": "ของผม",
+    "example": "This one is mine.",
+    "examplePronunciation": "an-níi khɔ̌ɔng phǒm",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w393",
+    "meaning": "For me",
+    "pronunciation": "sǎm-ràp phǒm",
+    "thai": "สำหรับผม",
+    "example": "It's difficult for me.",
+    "examplePronunciation": "sǎm-ràp phǒm yâak",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w394",
+    "meaning": "Sure!",
+    "pronunciation": "chua",
+    "thai": "ชัวร์",
+    "example": "Sure!",
+    "examplePronunciation": "chua",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w395",
+    "meaning": "To that extent?",
+    "pronunciation": "khà-nàat nán loei rǒe",
+    "thai": "ขนาดนั้นเลยเหรอ",
+    "example": "To that extent?",
+    "examplePronunciation": "khà-nàat nán loei rǒe",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w396",
+    "meaning": "I've been here before!",
+    "pronunciation": "phǒm khəəy maa thîi-nîi láew",
+    "thai": "ผมเคยมาที่นี่แล้ว",
+    "example": "I've already been here.",
+    "examplePronunciation": "phǒm khəəy maa thîi-nîi láew",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w397",
+    "meaning": "To be (e.g. a student)",
+    "pronunciation": "bpen",
+    "thai": "เป็น",
+    "example": "I used to be a student.",
+    "examplePronunciation": "mʉ̂a-gɔ̀ɔn bpen nák-rian",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w398",
+    "meaning": "Which one?",
+    "pronunciation": "an-nǎi",
+    "thai": "อันไหน",
+    "example": "Which one should I take?",
+    "examplePronunciation": "ao an-nǎi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w399",
+    "meaning": "What is this called?",
+    "pronunciation": "an-níi chʉ̂ʉ à-rai",
+    "thai": "อันนี้ชื่ออะไร",
+    "example": "What is this called?",
+    "examplePronunciation": "an-níi chʉ̂ʉ à-rai",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w400",
+    "meaning": "What for?",
+    "pronunciation": "sǎm-ràp à-rai",
+    "thai": "สำหรับอะไร",
+    "example": "What for?",
+    "examplePronunciation": "sǎm-ràp à-rai",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w401",
+    "meaning": "Second (time)",
+    "pronunciation": "wí-naa-thii",
+    "thai": "วินาที",
+    "example": "Wait ten seconds.",
+    "examplePronunciation": "rɔɔ sìp wí-naa-thii",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w402",
+    "meaning": "Minute",
+    "pronunciation": "naa-thii",
+    "thai": "นาที",
+    "example": "Wait five minutes.",
+    "examplePronunciation": "rɔɔ hâa naa-thii",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w403",
+    "meaning": "Week",
+    "pronunciation": "aa-thít",
+    "thai": "อาทิตย์",
+    "example": "Stay for a week.",
+    "examplePronunciation": "yùu nʉ̀ng aa-thít",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w404",
+    "meaning": "Weekend",
+    "pronunciation": "sǎo aa-thít",
+    "thai": "เสาร์อาทิตย์",
+    "example": "Are you free this weekend?",
+    "examplePronunciation": "sǎo aa-thít níi wâang mǎi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w405",
+    "meaning": "Next year",
+    "pronunciation": "bpii-nâa",
+    "thai": "ปีหน้า",
+    "example": "I'll go to Thailand next year.",
+    "examplePronunciation": "bpii-nâa jà bpai thai",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w406",
+    "meaning": "This year",
+    "pronunciation": "bpii-níi",
+    "thai": "ปีนี้",
+    "example": "I'm in Vietnam this year.",
+    "examplePronunciation": "bpii-níi yùu wîat-naam",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w407",
+    "meaning": "At the end of the month",
+    "pronunciation": "sîn-dʉan",
+    "thai": "สิ้นเดือน",
+    "example": "I'll be back at the end of the month.",
+    "examplePronunciation": "sîn-dʉan jà glàp",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w408",
+    "meaning": "Toward the end of the month",
+    "pronunciation": "bplaai-dʉan",
+    "thai": "ปลายเดือน",
+    "example": "I'll go toward the end of the month.",
+    "examplePronunciation": "bplaai-dʉan jà bpai",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w409",
+    "meaning": "Date",
+    "pronunciation": "wan-thîi",
+    "thai": "วันที่",
+    "example": "What's the date today?",
+    "examplePronunciation": "wan-níi wan-thîi thâo-rài",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w410",
+    "meaning": "Now / At present",
+    "pronunciation": "dtɔɔn-níi",
+    "thai": "ตอนนี้",
+    "example": "I'm here now.",
+    "examplePronunciation": "dtɔɔn-níi yùu thîi-nîi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w411",
+    "meaning": "Later",
+    "pronunciation": "dtɔɔn-lǎng",
+    "thai": "ตอนหลัง",
+    "example": "We'll talk later.",
+    "examplePronunciation": "khɔ̂i khui gan dtɔɔn-lǎng",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w412",
+    "meaning": "Nowadays / These days",
+    "pronunciation": "dǐao-níi",
+    "thai": "เดี๋ยวนี้",
+    "example": "People work a lot these days.",
+    "examplePronunciation": "dǐao-níi tham-ngaan yə́",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w413",
+    "meaning": "After that",
+    "pronunciation": "lǎng-jàak-nán",
+    "thai": "หลังจากนั้น",
+    "example": "After that, we go home.",
+    "examplePronunciation": "lǎng-jàak-nán glàp bâan",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w414",
+    "meaning": "When / At the time when",
+    "pronunciation": "tɔɔn thîi",
+    "thai": "ตอนที่",
+    "example": "When I was in Chiang Mai",
+    "examplePronunciation": "dtɔɔn thîi yùu chiang-mài",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w415",
+    "meaning": "Here (this place)",
+    "pronunciation": "thîi-nîi",
+    "thai": "ที่นี่",
+    "example": "It's very beautiful here.",
+    "examplePronunciation": "thîi-nîi sǔai mâak",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w416",
+    "meaning": "There",
+    "pronunciation": "thîi-nân",
+    "thai": "ที่นั่น",
+    "example": "There are a lot of people there.",
+    "examplePronunciation": "thîi-nân khon yə́",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w417",
+    "meaning": "At",
+    "pronunciation": "thîi",
+    "thai": "ที่",
+    "example": "I'm here.",
+    "examplePronunciation": "yùu thîi-nîi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w418",
+    "meaning": "By / Beside",
+    "pronunciation": "rim",
+    "thai": "ริม",
+    "example": "Sit by the river.",
+    "examplePronunciation": "nâng rim mâe-náam",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w419",
+    "meaning": "But",
+    "pronunciation": "tɛ̀ɛ",
+    "thai": "แต่",
+    "example": "I want to go, but I don't have time.",
+    "examplePronunciation": "yàak bpai dtàe mâi mii wee-laa",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w420",
+    "meaning": "Until / To",
+    "pronunciation": "thǔng",
+    "thai": "ถึง",
+    "example": "From the 23rd to the 25th",
+    "examplePronunciation": "wan-thîi yîi-sìp-sǎam thǔng yîi-sìp-hâa",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w421",
+    "meaning": "Even",
+    "pronunciation": "mɛ́ɛ-dtɛ̀ɛ",
+    "thai": "แม้แต่",
+    "example": "Even I don't know.",
+    "examplePronunciation": "mɛ́ɛ-dtɛ̀ɛ phǒm gɔ̂ɔ mâi rúu",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w422",
+    "meaning": "Except for",
+    "pronunciation": "nɔ̂ɔk jàak",
+    "thai": "นอกจาก",
+    "example": "I don't eat anything except rice.",
+    "examplePronunciation": "mâi gin à-rai nɔ̂ɔk jàak khâao",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w423",
+    "meaning": "Just that / That's all",
+    "pronunciation": "khâe nán",
+    "thai": "แค่นั้น",
+    "example": "That's all.",
+    "examplePronunciation": "khâe-nán eeng",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w424",
+    "meaning": "Just this / That's all",
+    "pronunciation": "khâe níi",
+    "thai": "แค่นี้",
+    "example": "That's all, I'll take just this.",
+    "examplePronunciation": "ao khâe-níi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w425",
+    "meaning": "Look like",
+    "pronunciation": "duu mʉ̌an",
+    "thai": "ดูเหมือน",
+    "example": "Looks like a Thai person.",
+    "examplePronunciation": "duu mʉ̌an khon thai",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w426",
+    "meaning": "More / Than",
+    "pronunciation": "gwàa",
+    "thai": "กว่า",
+    "example": "This one is better.",
+    "examplePronunciation": "an-níi dii-gwàa",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w427",
+    "meaning": "The most (superlative)",
+    "pronunciation": "thîi-sùt",
+    "thai": "ที่สุด",
+    "example": "The most beautiful",
+    "examplePronunciation": "sǔai thîi-sùt",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w428",
+    "meaning": "Almost / Hardly",
+    "pronunciation": "thâep",
+    "thai": "แทบ",
+    "example": "There are hardly any people.",
+    "examplePronunciation": "thâep mâi mii khon loei",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w429",
+    "meaning": "Not very / Not much",
+    "pronunciation": "mâi khɔ̂i",
+    "thai": "ไม่ค่อย",
+    "example": "I don't like it very much.",
+    "examplePronunciation": "mâi khɔ̂i chɔ̂ɔp",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w430",
+    "meaning": "Think that",
+    "pronunciation": "khít-wâa",
+    "thai": "คิดว่า",
+    "example": "I think it's good.",
+    "examplePronunciation": "khít-wâa dii",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w431",
+    "meaning": "Remember / Memorize",
+    "pronunciation": "jam",
+    "thai": "จำ",
+    "example": "Do you remember?",
+    "examplePronunciation": "jam dâai mǎi",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w432",
+    "meaning": "Say / Tell",
+    "pronunciation": "bòk",
+    "thai": "บอก",
+    "example": "Please tell me.",
+    "examplePronunciation": "bɔ̀ɔk nɔ̀i",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w433",
+    "meaning": "Kind / Kind-hearted",
+    "pronunciation": "jai-dii",
+    "thai": "ใจดี",
+    "example": "Thai people are kind-hearted.",
+    "examplePronunciation": "khon thai jai-dii",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w434",
+    "meaning": "Ordinary / Simple",
+    "pronunciation": "tham-má-daa",
+    "thai": "ธรรมดา",
+    "example": "A regular air conditioner",
+    "examplePronunciation": "ae tham-má-daa",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w435",
+    "meaning": "Okay / So-so",
+    "pronunciation": "gɔ̂ɔ dii",
+    "thai": "ก็ดี",
+    "example": "It's pretty good.",
+    "examplePronunciation": "gɔ̂ɔ dii ná",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w436",
+    "meaning": "Try / Make an effort",
+    "pronunciation": "phá-yaa-yaam",
+    "thai": "พยายาม",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w437",
+    "meaning": "Can't do it / Unable to do it",
+    "pronunciation": "tham mâi dâai",
+    "thai": "ทำไม่ได้",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w438",
+    "meaning": "Too much / Too many",
+    "pronunciation": "yə́ bpai",
+    "thai": "เยอะไป",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w439",
+    "meaning": "Wait / Be waiting",
+    "pronunciation": "ror",
+    "thai": "รอ",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w440",
+    "meaning": "Below / Downstairs",
+    "pronunciation": "lâang",
+    "thai": "ล่าง",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w441",
+    "meaning": "Me too",
+    "pronunciation": "phǒm gɔ̂ɔ mʉ̌an-gan",
+    "thai": "ผมก็เหมือนกัน",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "w442",
+    "meaning": "Get used to",
+    "pronunciation": "chin",
+    "thai": "ชิน",
+    "example": "",
+    "examplePronunciation": "",
+    "source": "Vocabulary list · 13 Dec 2026",
+    "added": "2026-12-13"
   }
 ]
