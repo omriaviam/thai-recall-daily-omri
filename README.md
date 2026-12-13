@@ -1,6 +1,6 @@
 # Thai Recall
 
-A static, no-account Thai vocabulary trainer with 378 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 168 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
+A static, no-account Thai vocabulary trainer with 388 cards: 210 records from all 22 pages of the supplied Thai.pdf, plus 178 additions from lesson-note images. English meanings, romanizations and example sentences retain the source wording and tone marks. Thai text is internal only. Distinct examples are retained.
 
 ## Run locally
 
@@ -72,3 +72,7 @@ Added 18 words and phrases from dcb8phmbb8gc7382smt0.jpg; skipped seven existing
 All 360 previous records and IDs are unchanged. Visible meanings and romanizations retain the source wording and tone marks. Thai spellings are reconstructed internally for native Thai synthesis; no examples were invented. The New filter shows this batch.
 
 All 18 new audio files use Premwadee. Browser checks passed for decoding all audio files, playback, card and example content, mobile overflow, absence of Thai script in the interface, and persistence of old and new progress.
+
+## 13 December 2026 update
+
+Added 10 cards from the lesson image, including three standalone phrases. The tiger and bear sentence is the example for Tiger. The bus destination stays blank as supplied. Skipped eight existing entries, including the shorter form of Get well soon. All 378 previous records and IDs are unchanged. Thai spellings for audio were reconstructed from the supplied meanings and romanizations.
